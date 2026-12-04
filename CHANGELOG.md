@@ -1,0 +1,227 @@
+# Changelog
+
+## 0.3.3
+
+**Anglais** (nouveau)
+- RogueFus se joue aussi en anglais : choix Français / English dans les Paramètres du launcher et dans les options du jeu. Sorts, objets et monstres gardent leurs noms anglais officiels (téléchargés avec les autres fichiers de Dofus Retro). En multijoueur, chacun garde son choix : un joueur en français et un joueur en anglais jouent ensemble.
+
+**Installation**
+- RogueFus s'installe avec **Dofus Retro** (gratuit dans l'Ankama Launcher) : son dossier d'installation, ou un zip de ce dossier. Un client Dofus 1.29 marche toujours.
+- La base du jeu (`game.sql`) est fournie avec le jeu : plus besoin de la chercher.
+
+**Launcher**
+- RogueFus s'ouvre sur son launcher : actualités, notes de version, état du jeu et gros bouton JOUER.
+- Première installation guidée en trois étapes (récupérer Dofus Retro, montrer son dossier ou son zip, installer), avec la progression.
+- Mise à jour automatique depuis GitHub (désactivable dans Paramètres) ; les fichiers du jeu à refaire sont refaits tout seuls.
+- Paramètres : ouvrir ou non le launcher au démarrage, réinstaller les fichiers, rechercher une mise à jour.
+
+**Forgemagie** (refaite selon les règles officielles)
+- Quatre résultats : succès critique (la rune passe), succès neutre (elle passe, d'autres caractéristiques baissent), échec neutre (rien ne se passe), échec critique (rien ne passe, d'autres baissent). La fenêtre affiche les chances des quatre.
+- Densités officielles des runes (une rune Vi donne 3 Vitalité pour 1 de densité, une rune Ini 10 Initiative, une rune So pèse 20). Une perte retire autant de densité que la rune, de préférence sur des caractéristiques de densité proche.
+- Reliquat (puits) : la densité perdue en trop est gardée par l'objet et les échecs suivants y puisent d'abord (sauf pour les runes PA, PM, PO et Cri). Porter l'objet vide son reliquat.
+- Over et exo : 101 de densité au plus par caractéristique et pour tous ensemble (pas de 2ᵉ PO sur un objet qui en a déjà une, un seul PA ou PM exo). Une exo de plus de 20 de densité (PA, PM, PO…) passe à 1 %. Un personnage ne compte qu'un PA, un PM et une PO exotiques, quel que soit son équipement.
+- Concasseur : 3 runes d'un palier s'assemblent en 1 rune du palier supérieur.
+
+**Niveau 200**
+- Les personnages montent jusqu'au niveau 200 (l'expérience jusqu'au niveau 100 ne change pas). Après 100, chaque niveau demande un peu plus, comme les monstres rapportent plus.
+- L'équipement va jusqu'au niveau 200 (coffres, butin, panoplies) ; quatre nouveaux coffres de 105 à 200.
+- Nouveaux succès : niveaux 150 et 200.
+
+**Donjons** (refaits d'après les guides 1.29)
+- 50 donjons au lieu de 21 : Tofus, Gelées, Rat Blanc, Rat Noir, Sphincter Cell, Bateau du Chouque, Moon, Dark Vlad, Arche d'Otomaï, Goulet du Rasboul, Laboratoire du Tynril, Canopée du Kimbo, Abraknydes, Chêne Mou, Maître Corbac, Blop Multicolore, Pandikazes, Firefoux, Dragoeufs, Skeunk, Bworker, Fungus, Minotot, Kralamoure Géant, Goule, Jorbak et les trois donjons de Nowel.
+- Quatre salles par donjon, comme dans le Dofus d'aujourd'hui : trois salles prises le long du donjon du jeu, puis celle du boss.
+- Chaque donjon donne les niveaux et la taille d'équipe du guide, et un « Guide » qui explique ses salles et son boss.
+- Les salles comme dans le jeu : certaines ont plusieurs versions (Maître Corbac, Gelées Royales, Blops Royaux, caverne du Koulosse…), une seule est tirée à chaque partie ; les salles de chemin (jungle de Moon, labyrinthes du Dark Vlad et du Minotoror, Firefoux, Nowel…) tirent leur groupe parmi les monstres de la carte, comme le jeu.
+- Bosses complétés : la Shin Larve finit le donjon des Larves, le Déminoboule et le Mominotor attendent avant le Minotoror.
+- Dofus comme en 1.29 : le Cawotte dans le donjon des Wabbits, l'Émeraude sur le Dark Vlad, le Pourpre sur le Minotoror et le Minotot.
+- **Compendium des donjons** (fenêtre du village, ou bouton dans la fenêtre des donjons) : pour chaque donjon, ses salles et leurs monstres, son boss (vie, résistances, sorts), la stratégie des guides et son Dofus.
+
+**Sorts des monstres** (vérifiés un par un dans les donjons)
+- « Tue la cible » : le Gobage du Papa Nowel et du Père Fwetar, le Festin de la Poupée Mortelle, le Kackitu du Rat Noir (tout ce qui est collé à lui), le coup critique du Moon et des Wobots ; les monstres qui explosent meurent vraiment (Coquille Explosive, Bomberfu, Aiguille).
+- Le Fauchalak tue d'un coup au contact et laisse un Fantôme d'Aventurier ; le Père Fwetar change ses jouets cassés en marionnettes.
+- Canopée du Kimbo : le Disciple pose une glyphe en damier sur toute la carte, qui tue qui y commence son tour ; le Kimbo n'y perd ses résistances que s'il y commence le sien.
+- Peste Noire (soigner l'infesté le blesse), Hallucination de l'Ougah (soigné à chaque coup), Silf le Rasboul (gagne les PA qu'on lui retire), Vulnérabilité du Kralamoure (seul moment où on le blesse).
+- Aussi : multiplicateurs de dommages (Abrakleurs, Kitsounes), renvoi de dommages (Champmanes), malus de soins (Blop Multicolore), vol de vitalité (Gloutoblop), jets minimisés (Vampire Dupyr), glyphes des Blops Royaux.
+- Une glyphe ne disparaît plus à la fin du tour où elle est posée (le tour de pose ne compte pas, comme les bonus).
+
+**Héritage** (fenêtre du village)
+- Ce que le compte accomplit, même avec des personnages disparus, donne des points d'héritage : chaque donjon terminé dans chaque difficulté, les paliers de niveau, la Tour sans Fin, les monstres vaincus, les challenges, les contrats.
+- Ils achètent les talents d'un arbre à trois branches (Combat, Fortune, Lignée), pour tous les personnages du compte : vitalité, initiative, résistances, dommages, expérience, kamas, prospection, soins, personnages qui commencent plus haut, expérience en plus pour rattraper son meilleur niveau. Réinitialisation gratuite.
+
+**Classes**
+- Plus de classe débloquée par un donjon : le compte gagne des points de classe et débloque les classes qu'il veut. Un point aux niveaux 50, 100, 150 et 200 (la première fois), et un pour le premier Donjon Bouftous, Dragon Cochon, Minotoror, Chêne Mou et Kralamoure Géant terminé : 9 points pour les 9 classes à débloquer. Les classes déjà débloquées le restent.
+
+**Incarnam** (nouveau)
+- Toute la zone d'Incarnam reconstruite à partir des cartes du client : 47 cartes réunies en une seule grande île à parcourir (temple, village, prairie, champs, forêt, clairière, lac, cimetière).
+- Elle remplace les chasses : des groupes de monstres y rôdent en liberté, et un clic sur un groupe lance le combat. Monstres d'Incarnam pour les jeunes héros, monstres de votre niveau ensuite ; tranquilles dans la Prairie et les Champs, plus coriaces dans la Forêt, la Clairière et au Lac, redoutables au Cimetière.
+- Après un combat, on reprend l'exploration là où on était ; les groupes battus ne reviennent qu'à la prochaine expédition.
+- Plus aucune coupure entre les cartes : l'île est dessinée d'un seul tenant et flotte dans un ciel bleu. Les obstacles ont été revus partout (on ne traverse plus un arbre ou une caisse au bord d'une carte).
+- Un seul temple à l'arrivée, adossé à la falaise (il était dessiné deux fois par deux cartes du client).
+- Trois fois plus de groupes de monstres. Ils se baladent, on voit tous les monstres du groupe, et le survol montre le niveau du groupe et chaque monstre, comme dans Dofus.
+- Combats sur place : le plateau est découpé dans la zone autour de la rencontre, bordé d'un contour bien visible, le reste s'assombrit en fondu.
+- On y part en parlant au PNJ des chasses, au village. En solo pour l'instant : en multijoueur, les chasses rapides restent.
+
+**Élevage** (refait)
+- Les dragodindes sauvages se capturent dans Incarnam : Rousses, Amandes et Dorées dans les prés, Ébène, Indigo, Pourpre ou Orchidée dans certains coins (Clairière, Forêt, Lac, Cimetière). Il faut la maîtriser en combat pour qu'elle rejoigne l'écurie, parfois avec un talent.
+- Talents : Robuste, Vive, Sage, Fouineuse, Précoce, Féconde. Croiser un mâle et une femelle donne un œuf qui mêle leurs couleurs et leurs talents (deux au plus, et parfois un nouveau). Un œuf éclot après quelques combats gagnés (couveuse de l'éleveur), qui vend aussi des œufs des couleurs sauvages.
+
+**Multijoueur**
+- La fenêtre Multijoueur le rappelle : jouez en ligne uniquement avec des personnes de confiance. Les ordinateurs des joueurs sont reliés directement entre eux, chacun peut donc voir l'adresse IP des autres.
+
+**Inventaire**
+- Au village, la fenêtre Équipement peut ouvrir le sac d'un autre personnage du compte à côté du sien : on glisse les objets d'un sac à l'autre (ou double-clic).
+
+**Tripot** (nouveau)
+- Les jeux du village se jouent avec des **jetons**, une monnaie à part : un gros gain ne peut plus remplir le compte en kamas.
+- Jetons : 20 achetables par jour contre des kamas (le prix suit le niveau de votre meilleur héros), et quelques-uns à chaque donjon fini (plus dans les difficultés hautes).
+- Comptoir du Tripot : uniquement du cosmétique. Une vitrine d'apparences pour la garde-robe (coiffes, capes, boucliers, familiers), renouvelée chaque lundi, et des titres à afficher.
+- Blackjack, Crash et Dés refaits : tables, cartes, jetons à miser.
+
+**Village**
+- Parler à un PNJ ouvre un dialogue en bas de l'écran (portrait, texte, réponses au clavier avec 1, 2, 3…, Échap pour partir).
+- Les fenêtres des jeux s'ouvrent au centre de l'écran.
+
+**Donjons**
+- Le Flib (Arche d'Otomaï) rend invisible son équipe, plus les héros.
+
+**Multijoueur**
+- Plus de liste des parties ouvertes : on rejoint une partie seulement avec son code, que l'hôte donne à ses amis. Le jeu ne se connecte plus aux inconnus qui cherchaient une partie (en pair-à-pair, chacun voyait l'adresse IP des autres).
+- L'appli ne montre plus les adresses du réseau local du PC aux autres joueurs.
+
+**Équilibrage**
+- Objets de maître du jeu retirés de la boutique, des coffres et du butin (Amulette de Jiva, Annobusés de Maître Jarbo, Divhugalch).
+- Les monstres bien plus hauts que le héros ne rapportent plus des kamas sans limite : leur part liée au niveau compte au plus 20 niveaux au-dessus du héros. Les salles des Firefoux, du Chêne Mou, du Kimbo ou du Kralamoure rapportaient trois à cinq fois plus que les autres donjons de leur niveau.
+
+## 0.3.2
+
+**Coop**
+- Chaque joueur tire désormais son propre butin (avant, tout le monde recevait les mêmes objets).
+- L'écran de fin de combat montre aussi l'expérience, les kamas, les objets et les fragments gagnés par les autres joueurs.
+
+**Combat**
+- Un malus de portée n'empêche plus un monstre (ou un joueur) de frapper au corps à corps : la portée ne descend jamais sous 1 case pour un sort qui l'atteignait, ni sous sa portée minimale.
+- Challenges visant un monstre (« Tuer … en dernier », « en premier ») : survoler le challenge met ce monstre en évidence.
+- Le Chaton de l'Ecaflip attaque enfin ses ennemis avec Chatataque (un soin ou un coup, une fois sur deux, comme dans le jeu d'origine).
+- Le Fouet de l'Osamodas ne se lance plus que sur une invocation, alliée ou ennemie.
+
+**Donjons**
+- Les salles de donjon peuvent donner une pièce de panoplie du niveau du donjon (plus souvent dans la salle du boss et en difficulté élevée).
+- Fragments et pièces dépendent de l'écart de niveau : tout est gagné jusqu'à 10 niveaux au-dessus du contenu, de moins en moins ensuite, plus rien à partir de 40 niveaux au-dessus (fini le farm d'Incarnam en Mythique).
+- Ordre des donjons : Champs et Ensablé passent avant les Bouftous.
+- Donjon Ensablé : Mob l'Éponge n'est plus présent deux fois dans la salle du boss.
+
+**Objets et artisanat**
+- Forgemagie : « Briser plusieurs » permet de choisir plusieurs objets (non portés) et de les briser d'un coup.
+- Forgeron : les panoplies se trient par type d'objet (arme, coiffe, cape, amulette, anneau, ceinture, bottes, bouclier).
+- Les infobulles passent au-dessus des fenêtres en combat (les jets d'équipement de l'inventaire étaient cachés) et les plus longues (bonus de panoplie) s'affichent sur deux colonnes, sans être coupées.
+
+**Familiers et dragodindes**
+- Un familier ou une dragodinde, plus les deux : équiper un familier renvoie la dragodinde à l'écurie, utiliser une dragodinde range le familier dans le sac.
+- Les dragodindes se démantèlent chez l'éleveur : leurs caractéristiques deviennent des runes de forgemagie (plus elles sont de haut niveau, plus il y en a).
+- Guide d'élevage chez l'éleveur : chaque couleur pure, ce qu'elle donne, et quelles couleurs croiser pour l'obtenir.
+
+
+## 0.3.1
+
+**Combat**
+- Challenge Zombie : il échoue désormais si un personnage finit son tour sans bouger ou se fait tacler (il demande un PM, pas un de plus ni un de moins). Il ne sort plus avec Statue.
+- Sur dragodinde : le son Pandi Spell se joue enfin, et seulement sur les sorts qui font des dégâts.
+
+**Dragodindes**
+- Les dragodindes courent avec leur vraie animation de course, cavalier en selle.
+- Monter et descendre de sa dragodinde se fait tout de suite, sans temps d'attente.
+
+**Village**
+- Retouches de la Taverne des âmes et de l'île.
+
+
+## 0.3
+
+Cette version réunit les nouveautés des 0.2.7 et 0.2.8.
+
+**Arène des âmes**
+- Nouvelle Taverne des âmes : le soleil à côté du panneau des contrats y mène. Ilyzaelle, la maîtresse des âmes, y vend les pierres d'âme du jeu (petites, moyennes et grandes ; hasardeuses, normales et heureuses).
+- Capture comme dans Dofus : une pierre d'âme en main, lancez le sort « Capture d'âmes » pendant un combat de chasse, de donjon ou de la Tour. À la victoire, tentez votre chance sur chaque monstre vaincu avec une pierre assez puissante pour son niveau (sinon : « Pierre d'âme de niveau supérieur requise »). La pierre est utilisée même si l'âme s'échappe ; les chances sont celles de la pierre plus le bonus du sort, moitié moins contre un boss.
+- Bestiaire : jusqu'à 60 âmes, avec leur grade, leur niveau et leurs sorts.
+- Combats d'âmes : une équipe de 3 âmes contre des âmes de son niveau (facile, normal, difficile), sur le plateau des combats, avec les vrais sorts des monstres. Une âme vaincue est seulement K.O. ; les victoires rapportent des kamas et font monter les âmes de grade (jusqu'à 5). Pas de capture dans l'arène. En solo pour l'instant.
+- Les pierres d'âme achetées en 0.2.8 deviennent des Petites Pierres d'âme dans le sac.
+
+**Combat**
+- Fin de combat comme dans Dofus : durée et nombre de tours, challenges réussis ou échoués, tableau des gagnants et des perdants (niveau et barre d'expérience, XP gagnée, kamas, objets gagnés), puis le journal (niveaux, sorts, succès).
+- Défaite : le même tableau, puis une stèle pour chaque personnage mort, avec le portrait de sa classe.
+- Placement sans fenêtre : le bouton de fin de tour sert de « Prêt ». En coop, on l'annule pour bouger encore, et les épées croisées de Dofus apparaissent au-dessus des joueurs prêts.
+- Ordre de jeu fidèle à Dofus : les équipes jouent chacune leur tour, et l'ordre s'affiche dès le placement.
+- IA : les monstres blessés se battent jusqu'au bout, ceux qui frappent au corps à corps ne restent plus à distance, et un glyphe n'est traversé que s'il n'y a pas d'autre chemin (plus de monstres qui refusent d'attaquer).
+- Niveau des combattants dans leur fiche, et au survol pendant le placement.
+- Durées des effets : le tour où on se lance un sort ne compte plus (Mot de Prévention 1 tour tient jusqu'à la fin du tour suivant).
+- Sorts qui ne touchent que certaines cibles : l'Épée Divine ne blesse plus les alliés, et ainsi de suite pour tous les sorts concernés.
+- Ennemis invisibles vraiment invisibles : ni silhouette, ni son, ni fiche ou portée au survol, et ils ne bloquent plus la ligne de vue ; marcher sur l'un d'eux arrête le personnage : « Quelque chose bloque le passage ».
+- « Fin du tour » pendant une action : le tour passe une fois l'action finie.
+- Animations de sorts corrigées : Flèche Enflammée, Destructrice, Punitive et une vingtaine d'autres ; Couper et plusieurs effets ne se rejouent plus en boucle.
+- Sons : coup critique et échec critique remis à l'endroit, sons des attaques sur dragodinde et de l'arc du Crâ.
+- Icônes d'effets juste au-dessus des têtes ; la file d'attente ne coupe plus le combattant actif.
+
+**Équilibrage**
+- Monstres et personnages tels que dans Dofus : plus de monstres affaiblis quand on est peu nombreux, plus de monstres renforcés dans la Tour, et la vie des classes redevient celle d'origine (fin des bonus de vie du Féca et du Pandawa).
+- Chasses : on dose le combat par la composition du groupe, dont le niveau total suit celui des personnages (le niveau de groupe de Dofus), selon la difficulté choisie. La fenêtre de chasse indique le niveau des monstres.
+- Tour sans Fin : elle se durcit par la composition de ses étages, plus par les caractéristiques des monstres.
+- Donjons : tels que dans le jeu de base en difficulté normale (Héroïque et Mythique gardent leurs monstres renforcés).
+- Expérience : une salle de donjon ou un étage de la Tour rapporte toujours plus qu'une chasse difficile de son niveau.
+
+**Village et donjons**
+- La barre d'icônes ne mène plus aux PNJ : on va voir le forgeron, la chasse, les donjons et l'arène des âmes sur l'île. Icônes de Dofus pour l'Équipe, les Succès, le Multijoueur et les Émotes.
+- Cliquer sur un soleil fait changer de lieu, comme dans Dofus.
+- Course sur les longs trajets, et en tenant Maj (LT à la manette) en déplacement libre.
+- Soin complet entre chaque salle de donjon et chaque étage de la Tour.
+- Dragodindes : le cavalier porte sa coiffe, sa cape et son équipement, et les autres joueurs le voient monté.
+- Toujours pleine vie au village (un malus de vitalité ne retire plus de PV).
+
+**Objets**
+- Pierres d'âme : tenues en main à la place de l'arme, elles donnent le sort « Capture d'âmes ».
+- Résistances fixes (Amulette de l'Homme Ours…) et prospection prises en compte (la prospection augmente les chances de butin).
+- Sacs à dos : portés à la place de la cape et dessinés sur le personnage ; certains complètent une panoplie (Sac-Cawotte du Wabbit…).
+- Les pièces de panoplie qui ne donnent rien seules (Ceinture du Bouftou, Ceinture en Mousse…) se trouvent de nouveau, pour compléter leur panoplie.
+- Retirés du jeu : la panoplie du Champion, les armes éthérées et les objets qui ne donnaient rien (hors panoplie).
+
+**Interface**
+- Plus aucune fenêtre du navigateur : les confirmations (supprimer un personnage, duel à mort, réinitialiser, restaurer une sauvegarde…) s'ouvrent dans le style du jeu.
+
+
+## 0.2.6
+
+**Combat**
+- Menu du personnage en bas à droite (caractéristiques, sorts, équipement), modifiable pendant le placement uniquement, en solo comme en coop.
+- Icônes des effets au-dessus des combattants (bonus en bleu, malus en rouge), masquables.
+- Clic sur un combattant : sa fiche reste épinglée (buffs, poisons, états).
+- Survol de la file d'attente : le combattant est mis en évidence sur le plateau.
+- Montrer une case à l'équipe : Alt + clic ou bouton ▼.
+- Duels à mort, avec confirmation des deux côtés, et trois succès.
+- Partie privée : elle n'apparaît plus dans la liste, on la rejoint avec son code.
+- Abandon : une chance sur deux de perdre tout l'équipement porté, sinon le personnage meurt.
+- Temps par tour fixé à 60 s.
+- Manette : le curseur reste dans les cases de déplacement.
+
+**Village**
+- Ambiance sonore (vagues, vent, oiseaux), avec son propre réglage.
+- Un clic pendant la marche change la destination.
+- Barre d'icônes repliable (animée à l'ouverture et à la fermeture), au style de l'encadré du personnage.
+- Points de capital et de sort à dépenser : icônes à côté de l'encadré.
+- Forgeron : panoplies triées par niveau, filtre ± 10 niveaux, filtres par bonus (agilité, PA…).
+- Coffres refaits : objets hors panoplie, la rareté fixe la qualité des jets, et un légendaire peut gagner une ligne bonus (1 % +1 PA, 2 % +1 PM, 3 % +1 PO).
+- Kamas : un combat rapporte bien plus quand le groupe ennemi est de haut niveau, et les donjons et la Tour sans Fin rapportent toujours plus que les chasses (bonus à chaque salle, doublé contre un boss).
+- Mort définitive renforcée : restaurer une ancienne sauvegarde ne ramène plus un personnage mort.
+- Barres de sorts : retirer un sort, éditeur affiché à la demande.
+- Fenêtres déplaçables à la souris.
+
+**Interface**
+- Mise à jour en un clic depuis le jeu (écran titre ou Options) : téléchargement, installation, redémarrage. Personnages et fichiers du jeu gardés.
+- Échap ou Start ouvre les Options : son, raccourcis (onglet à part), retour à l'écran titre, quitter.
+- Boutons Musique / Sons / Ambiance retirés de l'écran (ils sont dans les Options).
+- Thème sombre : chat, menu de la manette et barre d'icônes harmonisés.
+
+**Corrections**
+- Objets de maître de jeu (MJ) retirés du jeu et des sauvegardes (+300 dans toutes les caractéristiques au niveau 1…).
+- Apparence (coiffe, bouclier, « objet porté ») fausse au village.
+- Molette du village qui sautait des crans.
+- Bande sombre en bas de l'écran du village.
+- Musique du village parfois absente au premier passage.
