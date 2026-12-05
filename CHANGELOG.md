@@ -1,5 +1,63 @@
 # Changelog
 
+## 0.4.0
+
+**Trame principale : le Dofus Englouti** (nouveau)
+- Une enquête dans Incarnam abandonnée, en un prologue et dix chapitres (niveaux 1 à 100). On la commence en parlant au tavernier Alakarte, puis à l'archéologue Ysolde Varech, près du zaap d'Incarnam. Les esprits, les inscriptions draconiques et Silas Corvanne racontent ce qu'est devenu le Dofus volé par Octave Marémont.
+- Les décors d'Incarnam deviennent des éléments de quête : barque échouée, puits, tombes du cimetière, statue du dragon… Un « ! » flotte au-dessus de ce que l'étape demande.
+- Chaque chapitre a ses combats : un groupe de quête posé sur la carte (crabes, pilleurs, Chafers, rats, brèches pleines de créatures marines…), jusqu'au Gardien des Marées.
+- La trame avance pour le compte : la mort d'un personnage ne fait pas perdre l'enquête. Chaque chapitre demande le niveau du personnage joué et rapporte des kamas et de l'expérience.
+- Récompense finale, le **Dofus Englouti** : +100 Vitalité, +20 Sagesse, +5 % de résistance dans tous les éléments. Son passif **Dernière Marée** donne, sous 25 % de vie, un bouclier de 15 % des PV max pendant 2 tours (une fois par combat). Une fois la trame finie, chaque autre personnage peut affronter de nouveau le Gardien pour obtenir le sien.
+- **Anna Liste, l'annaliste du comptoir** (à la place d'Atcham) tient la chronique de l'enquête : un « ! » au-dessus de sa tête, elle montre le chapitre en cours et ses étapes. Dans Incarnam, l'étape à faire s'affiche en haut à droite.
+
+**Dragodindes sauvages** (comme dans Dofus)
+- Capture à l'officielle : un **Filet simple de capture** en main (vendu 500 k par Dindo l'Éleveur) donne le sort « Apprivoisement de monture ». La dragodinde sauvage combat avec ses gardiens : lancer le sort, puis l'achever tant qu'il agit, et elle est capturée à la fin du combat (le filet se déchire). Tuée sans cela, elle est perdue.
+- Seules les couleurs sauvages du jeu vivent dans Incarnam : Amande, Rousse, et Dorée au cimetière. Les autres naissent des croisements.
+
+**Incarnam**
+- Vue semi-tactique au choix (bouton ▦ du HUD de combat, retenu dans les options) : le plateau opaque des donjons monte sur la carte et les décors passent dessous (plus aucun arbre ne cache un combattant). Par défaut, la grille sur le terrain comme avant.
+- Le pont suspendu de la Prairie : la crevasse continue sous le pont (au lieu d'un sol de roche), et il se traverse aussi au clavier et à la manette (les passages d'une case en biais ne bloquent plus).
+- **Plus fluide** : un combat lancé dans Incarnam s'ouvre aussitôt (environ 0,15 s au lieu de près de 2 s la première fois), sans à-coup. Le jeu prépare le prochain combat pendant qu'on se promène. L'entrée dans Incarnam ne fige plus l'image une demi-seconde.
+
+**Métiers**
+- Chaque métier s'arrête là où s'arrête son contenu : Paysan et Bûcheron niveau 50, Pêcheur, Boulanger et Poissonnier niveau 30. Expérience des métiers ×3 au lieu de ×5 (environ 1 h pour le niveau 50).
+- Incarnam a maintenant toutes les essences de bois du Frêne à l'Orme (une nouvelle tous les 5 niveaux, les plus rares au fond des bois) et quatre sortes de poissons.
+- Une ressource bien en dessous du niveau du métier rapporte encore de l'expérience. **Récoltes exceptionnelles** : de temps en temps, deux fois plus de ressources et d'expérience (5 %, +2 % tous les 10 niveaux).
+- **Paliers** tous les 10 niveaux : des kamas (1 000 au niveau 10, 5 000 au niveau 50) et, pour le Boulanger et le Poissonnier, une nourriture qui soigne 15 % de plus. Un succès et un titre pour chaque métier monté au maximum.
+- Les ressources se revendent moins cher (le Lin 21 k au lieu de 81 k) : récolter ne rapporte plus plus qu'un donjon, sans aucun risque.
+
+**Village**
+- Toucher un PNJ en marchant n'ouvre plus son dialogue : un clic dessus (ou A à la manette).
+- Caméra un peu plus éloignée par défaut dans le village et dans Incarnam (la molette règle toujours le zoom).
+- **Zaap** : au milieu du cercle de pierres levées de l'île, relié au zaap d'Incarnam (devant le temple). On arrive et on repart d'Incarnam par lui.
+
+**Fenêtres** (nouvelle présentation)
+- Options, succès, métiers et donjons : une liste à gauche, le détail à droite. Les options ont une recherche. Les succès ont des points, comme dans le Dofus actuel. Les donjons montrent leurs trois difficultés côte à côte.
+- Caractéristiques : on saisit le nombre de points à investir d’un coup. Le récapitulatif PV / PA / PM / PP tient en quatre pastilles.
+- Le héros en haut à gauche dans un bandeau façon 1.29 : portrait carré, PV écrits dans leur barre, expérience, kamas. Les points à dépenser s’affichent sur les boutons Caractéristiques et Sorts. Le chat est plus large et montre plus d’historique ; les émotes se choisissent par son bouton ☺ (le menu Émotes disparaît). Les challenges de combat passent en bas à gauche.
+- Les métiers ne listent que les ressources qui poussent vraiment dans le jeu. Les sauvegardes de secours ne sont plus dans les options.
+- Multijoueur : deux cartes, Héberger et Rejoindre, et l’avertissement sur une ligne. Héritage façon livre de sorts : un onglet par branche, les objectifs dans le leur.
+- **Thèmes** : le Sombre reprend le style du menu principal, et trois nouveaux s’ajoutent : Ambre (l’ancien sombre), Bonta et Brâkmar.
+- Le chat montre aussi ce qu’on dit en jouant seul, et le replier ne l’agrandit plus. Maj + clic sur un « + » des caractéristiques : 10 points d’un coup.
+- **Sorts** façon livre 1.29 : un onglet par sorte (classe, spéciaux, maîtrises d’armes), les sorts en grille d’icônes, et à droite le sort choisi avec ses niveaux, ses effets, ce que donne le niveau suivant et le bouton pour le monter.
+- **Banque** : le sac et le coffre du compte côte à côte, en grilles ; on glisse un objet d’un côté à l’autre (ou un clic), « Tout déposer » / « Tout retirer ».
+- **Forgemagie** : l’objet sur l’enclume, la rune à côté et « Frapper » ; une jauge par caractéristique, les chances en une barre, le reliquat et l’over en jauges. Objets et runes se glissent sur l’établi.
+- **Éleveur** : les familiers en vitrine de cartes, filtrés par caractéristique, avec « Adopter ». **Maison** : sa vignette et son état, les maisons des amis en cartes.
+- **Dragodindes** : on ne vend plus d’œufs. Les sauvages se capturent dans Incarnam, les autres couleurs naissent des croisements. L’écurie tient en lignes sur deux colonnes, avec peu de texte (le détail au survol).
+- Le **chat** est replié par défaut en bulle, en bas à gauche, avec le nombre de messages non lus ; un clic ou Entrée le déplie.
+- Comptoir du Tripot : moins de texte ; la vitrine est marquée « Apparence » (seulement le look pour la garde-robe, aucune caractéristique).
+- Le tavernier n’envoie plus à Incarnam (on y va par le zaap) et les chasses rapides disparaissent : on monte de niveau en tapant les monstres d’Incarnam. Le tavernier donne maintenant les contrats du jour, dont les chasses se font dans Incarnam (la difficile : au Cimetière). Joris et Atcham quittent le Tripot : Kerubim fait jouer à tout (blackjack, Crash, dés).
+
+**Équilibrage**
+- Héritage : Fureur héritée +2 % de dommages par rang (au lieu de 5 %), Peau d’Ancien +1 % de résistances par rang (au lieu de 2 %).
+- À dragodinde, on court plus vite qu’à pied aussi au clavier et à la manette (avant : la même vitesse).
+- Plus de nom de lieu en haut de l’écran ; les options s’ouvrent par l’engrenage seul.
+- **La Tour sans Fin est retirée.** Le Marteau de Moon se débloque en finissant le Donjon de Moon. Les points des parchemins déjà achetés restent.
+
+**Création de personnage**
+- Sur l'illustration du menu principal, au lieu du fond marron.
+- **Intro en BD** à la création d'un personnage : l'histoire de l'île (le Dofus englouti, le zaap vers Incarnam) en deux cases illustrées (clic, Espace ou Entrée ; Échap ou « Passer » pour la sauter).
+
 ## 0.3.3
 
 **Anglais** (nouveau)
