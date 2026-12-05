@@ -1,5 +1,24 @@
 # Changelog
 
+## 0.4.3
+
+**Images HD** (nouveau)
+- Nouvelle option **Qualité des images** dans le launcher (à l'installation ou dans Paramètres) : **Normale** ou **HD**.
+- En HD, les personnages, monstres, sorts, cartes et maisons sont deux fois plus fins : bien plus nets sur les grands écrans et quand on zoome. Installation plus longue, environ 2 fois plus de place (près de 4 Go).
+- Changer de qualité refait les images au prochain lancement (une mise à jour des fichiers).
+
+**Dragodindes sauvages**
+- Cliquer sur une dragodinde sauvage d'Incarnam ouvre sa fiche : niveau, sexe, ce qu'elle donne, son talent, et si un filet de capture est en main. Puis **Tenter la capture** ou **Ne pas combattre**.
+- Le combat se fait contre la dragodinde seule (plus de monstres du coin avec elle).
+- Capturée, elle garde le sexe et le talent annoncés sur sa fiche.
+- En combat, elles ont la couleur de leur robe (Amande, Rousse, Dorée).
+
+**Talent Caméléone** (nouveau)
+- Une dragodinde Caméléone prend les couleurs de son cavalier. Il se trouve sur les dragodindes sauvages et se transmet par les croisements, comme les autres talents.
+
+**Multijoueur**
+- Tout le groupe doit avoir la 0.4.3 pour jouer ensemble.
+
 ## 0.4.2
 
 **Incarnam en multijoueur** (nouveau)
