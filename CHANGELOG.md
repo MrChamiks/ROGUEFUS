@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.4.1
+
+**Incarnam**
+- L'interface du village est maintenant aussi dans Incarnam : le bandeau du héros, le chat et la barre de fenêtres (caractéristiques, sorts, équipement, compendium, héritage, métiers), avec les mêmes raccourcis. La barre du haut (groupes, niveaux des métiers) disparaît ; on rentre sur l'île par le zaap.
+- On traverse le blé et les autres cultures, les herbes et les fleurs au lieu d'en faire le tour.
+- Les zaaps décoratifs de la sortie du temple, qui ne menaient nulle part, sont retirés.
+- L'ambiance sonore n'a plus de vagues ni de mouettes (Incarnam flotte dans le ciel) : du vent dans les herbes et des oiseaux.
+- La trame indique bien qu'Ysolde attend près du zaap d'Incarnam, là où l'on arrive.
+
+**Interface**
+- Le bouton du chat se clique de nouveau, et il est dans le coin inférieur gauche, à la hauteur de la barre de fenêtres.
+
 ## 0.4.0
 
 **Trame principale : le Dofus Englouti** (nouveau)
