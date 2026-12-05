@@ -1,5 +1,38 @@
 # Changelog
 
+## 0.4.2
+
+**Incarnam en multijoueur** (nouveau)
+- On explore Incarnam à plusieurs : chaque joueur du groupe voit les autres se déplacer et parler, et les mêmes groupes de monstres (ils ne se baladent plus quand on est en groupe).
+- Un joueur attaque un groupe ou une dragodinde sauvage : après « Prêt ? », tout le groupe entre dans le combat, sur place. Le groupe battu disparaît pour tout le monde.
+- Le zaap du village mène à Incarnam même en groupe. Les combats de la trame se jouent toujours seul.
+
+**Ornements d'ailes** (nouveau)
+- Les points de succès débloquent les ailes en bois des mercenaires, en 10 paliers (de 50 à 2 500 points). On choisit celles qu'on porte dans la fenêtre des succès ; elles s'affichent au-dessus du nom, aussi chez les autres joueurs.
+
+**Eau et puits**
+- L'eau se puise dans les puits d'Incarnam (3 à 6 par puisage) au lieu de s'acheter.
+
+**Combats**
+- Le lancement d'un combat dans Incarnam est fluide : plus d'écran qui clignote.
+- Abandonner : une croix rouge à côté des petits boutons, sous le portrait.
+- Les challenges sont en haut à gauche. Le chat est dans tous les combats, en bas à gauche, à côté de la barre de sorts (plus étroit s'il manque de place).
+- Le portrait du héros n'est plus écrasé (Crâ…).
+
+**Interface**
+- Infobulle des groupes façon Dofus : le niveau puis les monstres, leurs noms en jaune.
+- La barre de fenêtres d'Incarnam a tous les boutons du village ; icônes centrées, sans lettre de raccourci dessous.
+- Les équipiers sont collés au bandeau du héros.
+- La bulle de dialogue du zaap montre le zaap ; Ysolde attend un peu plus loin, à droite du zaap.
+- Nouvelle image pour le Dofus Englouti.
+
+**Métiers** (simplifiés)
+- Une seule ressource par métier, comme à Incarnam : le **Blé** pour le Paysan, le **Frêne** pour le Bûcheron, le **Goujon** pour le Pêcheur. Les autres arbres, cultures et coins de pêche restent sur la carte, en décor.
+- Tous les métiers montent au niveau 30 (paliers aux niveaux 10, 20 et 30).
+- Les recettes suivent : farine de blé, pains (Pain d'Amakna, Pain au Blé Complet), planches en frêne, goujons vidés et en tranches.
+- La récolte se revend selon le niveau du métier : 1 k pièce au niveau 1, 6 k au niveau 10, 46 k au niveau 30. Un ancien stock d'autres ressources se revend toujours.
+- **Animations de récolte** : le héros fauche ou coupe le bois (comme avec la faux et la hache de Dofus) et lance sa ligne pour pêcher.
+
 ## 0.4.1
 
 **Incarnam**
