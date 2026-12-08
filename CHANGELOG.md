@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.5.1
+
+**Les ailes se gagnent en Hardcore**
+- Les ailes en bois ne viennent plus des points de succès du compte : chaque personnage gagne les siennes avec les succès qu'il accomplit **lui-même en Hardcore** (un succès déjà obtenu sur le compte compte aussi s'il est refait en Hardcore).
+- Un personnage Hardcore qui tombe garde le grade d'ailes atteint, mais ne monte plus en Relax. Un personnage créé en Relax n'en porte pas.
+- Les personnages Hardcore d'avant la mise à jour gardent leurs ailes.
+
+**Nouveaux titres**
+- Les points de succès du compte donnent un titre à chaque palier, en Relax comme en Hardcore : Aventurier Prometteur, Baroudeur, Explorateur Aguerri, Pilier d'Astram, Chasseur de Gloire, Héros Reconnu, Légende des Douze, Champion du Krosmoz, Gardien des Douze, Mythe d'Astram.
+- Titres réservés au Hardcore, par niveau : Sans Filet (20), Survivant (50), Increvable (100), Nargue-la-Mort (150), Fléau de la Faucheuse (200). Un personnage tombé en Relax garde ceux du niveau atteint avant sa chute.
+- La fenêtre des succès montre le prochain titre à gagner.
+
+**Le phénix d'Astram**
+- Après une défaite, on se relève près de la statue du phénix, dans la Clairière, au lieu de l'endroit du combat.
+
 ## 0.5.0
 
 **Astram, une seule grande île** (nouveau)
