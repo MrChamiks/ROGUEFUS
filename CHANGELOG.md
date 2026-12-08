@@ -16,7 +16,7 @@
 
 **Nouvelle trame : Le Dofus Englouti**
 - Une nouvelle intro illustrée et racontée (voix et sous-titres) : la Chute d'Incarnam.
-- Une quête d'accueil pour découvrir Astram et ses services, puis le prologue et les trois premiers chapitres de la campagne : Bienvenue à Astram, Les Échos du Monde, Un souvenir imparfait, Ce que le monde a oublié.
+- Une quête d'accueil pour découvrir Astram et ses services, puis les chapitres I à IV de la campagne (sur X, du niveau 1 au niveau 150) : Bienvenue à Astram (niv. 1), Les Échos du Monde (niv. 15), Un souvenir imparfait (niv. 30), Ce que le monde a oublié (niv. 45). La suite arrive dans les prochaines versions.
 
 **Mode Relax** (nouveau)
 - À la création, on choisit le mode : **Hardcore** (par défaut, le jeu est pensé pour lui) ou **Relax** (une défaite ne coûte ni le personnage ni son équipement).
