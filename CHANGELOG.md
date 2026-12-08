@@ -1,5 +1,49 @@
 # Changelog
 
+## 0.5.0
+
+**Astram, une seule grande île** (nouveau)
+- Incarnam est tombée sur Amakna : l'île née de la Chute s'appelle **Astram**. Le village, la Prairie, les Champs et l'ancienne île du hub forment maintenant une seule carte, reliée par un banc de sable.
+- On arrive par le bateau, au ponton au nord de l'île. L'île des aventuriers disparaît : le zaap mène aux autres zaaps d'Astram.
+- Un village reconstruit après la dévastation : chemins entre les maisons, place autour du zaap, plage, reflets du soleil sur l'eau.
+- Les PNJ sont placés là où on les attend, avec la petite icône du client au-dessus de leur tête pour voir de loin qui fait quoi.
+- Des aventuriers se baladent sur l'île : ils vont aux boutiques, récoltent, pêchent, attaquent des monstres et discutent.
+- Derrière une maison, le toit devient transparent pour voir son personnage.
+
+**Cartes**
+- **Minimap** en haut à droite (molette : zoom, clic : y aller), désactivable dans les options.
+- **Carte de la zone** en entier : touche **N** (clic : y aller).
+
+**Nouvelle trame : Le Dofus Englouti**
+- Une nouvelle intro illustrée et racontée (voix et sous-titres) : la Chute d'Incarnam.
+- Une quête d'accueil pour découvrir Astram et ses services, puis le prologue et les trois premiers chapitres de la campagne : Bienvenue à Astram, Les Échos du Monde, Un souvenir imparfait, Ce que le monde a oublié.
+
+**Mode Relax** (nouveau)
+- À la création, on choisit le mode : **Hardcore** (par défaut, le jeu est pensé pour lui) ou **Relax** (une défaite ne coûte ni le personnage ni son équipement).
+- Un personnage Hardcore qui tombe au combat continue en Relax, pour toujours (une stèle garde son nom). Hardcore et Relax ne jouent pas ensemble.
+
+**Eliotrope** (nouveau, en bêta)
+- Une nouvelle classe : elle ouvre des portails sur le champ de bataille et y fait passer ses sorts, plus forts à chaque traversée.
+
+**Donjons : le campement** (nouveau)
+- Entre deux combats d'un donjon, on attend au **Campement** : une clairière de Pandala, la nuit, autour d'un feu. On s'y déplace (souris, ZQSD / WASD) avec sa barre d'icônes et le chat.
+- Tamaya, l'éclaireuse pandawa, montre les monstres de la salle suivante et lance le combat. On peut aussi quitter le donjon et le reprendre plus tard.
+- Pas de soins gratuits : on mange depuis l'inventaire (onglet 🍞, double-clic).
+- La fenêtre des donjons est redessinée : la salle du boss en image, les salles en vignettes, des cartes de difficulté plus lisibles.
+
+**Le boulanger**
+- Xavier le Boulanger remplace le maître de chasse (les chasses sont au tableau des contrats) : il donne **5 pains par jour**.
+
+**Divers**
+- Auras des niveaux 100 et 200 hors combat, comme dans Dofus 1.29 (désactivables dans les options).
+- La musique d'Astram est la musique d'Amakna.
+- Fin de l'intro plus douce : fondu au noir, puis la musique, l'île chargée pendant le noir.
+- Installation du mode HD corrigée.
+- Meilleures performances sur la grande carte.
+
+**Multijoueur**
+- Tout le groupe doit avoir la 0.5.0 pour jouer ensemble.
+
 ## 0.4.3
 
 **Images HD** (nouveau)
