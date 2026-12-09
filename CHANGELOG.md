@@ -1,5 +1,31 @@
 # Changelog
 
+## 0.5.2
+
+**Le niveau de l'île** (nouveau)
+- Astram se souvient du monde d'où elle est tombée : l'île a maintenant **7 niveaux**, comme les niveaux du monde de Diablo. À partir du niveau II, ses terres de chasse font apparaître les **vrais monstres de Dofus 1.29**, en groupes tirés des sous-zones d'origine, aux niveaux où on les y croisait.
+- Les niveaux : I Les Échos d'Incarnam (niv. 1 à 25), II Souvenirs d'Amakna (20 à 55), III Mirages de Cania (50 à 90), IV Terres sauvages (85 à 130), V Jungles d'Otomaï (125 à 170), VI Le Krosmoz déchiré (165 à 200), VII Les Spectres de Grobe (190 à 200).
+- On les ouvre un par un : les combats gagnés au niveau le plus haut remplissent une jauge d'énergie. Jauge pleine, un **gardien de l'île** attend près de la statue du phénix ; le battre ouvre le niveau suivant.
+- À la **statue du Phénix** (dans la Clairière), on choisit le niveau de l'île parmi ceux ouverts, plus bas aussi, ou on le laisse suivre le niveau du héros.
+- La progression est celle du compte, séparée en Hardcore et en Relax. Les niveaux que vos personnages ont déjà le niveau d'atteindre sont ouverts d'office.
+- Les Spectres de Grobe : les fantômes Pandawas de l'Île de Grobe, moins nombreux mais bien plus forts.
+
+**Archimonstres** (nouveau)
+- De temps en temps, un **archimonstre** prend la place d'un monstre de son espèce dans un groupe de l'île. Une petite **flamme bleue** au-dessus du groupe le signale.
+- Il rapporte deux fois l'expérience de son monstre.
+
+**Livre de quêtes** (nouveau)
+- Touche **L** : les quêtes du personnage (accueil, trame du Dofus Englouti, contrats du jour), en cours ou terminées, sur le modèle de la fenêtre Quêtes du client 1.29 : l'étape en cours, ses objectifs, ses récompenses, et la liste des étapes.
+- Une case **Suivre** par quête : les quêtes suivies s'affichent en haut à droite de l'écran.
+
+**Interfaces dans la charte 1.29**
+- Toutes les fenêtres reprennent les couleurs et les formes du client 1.29 : boutons orange, onglets bruns, listes alternées, infobulles noires, dialogues des PNJ, écran titre, combat. Les thèmes (Sombre, Ambre, Bonta, Brâkmar) restent disponibles.
+- Les tables du Tripot (blackjack, dés, crash) sont refaites : tapis aux couleurs du thème, vraies cartes et vrais dés dessinés.
+
+**Corrections**
+- En arrivant sur l'île, le sol n'apparaît plus en retard.
+- Le suivi de quête ne passe plus par-dessus les fenêtres du village.
+
 ## 0.5.1
 
 **Les ailes se gagnent en Hardcore**
