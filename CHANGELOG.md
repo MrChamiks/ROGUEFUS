@@ -5,6 +5,9 @@
 **Launcher**
 - Un bouton **Vérifier les fichiers** (sur l'accueil et dans Paramètres) : chaque fichier du jeu est contrôlé. S'il en manque un ou qu'un est abîmé, le bouton **Réparer** retélécharge la version et la réinstalle, sans toucher aux personnages ni aux données du jeu.
 - Un **correctif** publié sur une version déjà sortie est maintenant reconnu : le launcher le propose (ou l'installe tout seul si la mise à jour automatique est activée), au lieu de croire le jeu à jour.
+- La barre d'installation ne recule plus pendant une étape (elle repartait au début de l'étape à chaque nouvelle série de fichiers).
+- Passer les images en **HD** demande maintenant une confirmation (c'est long et ça prend près de 4 Go).
+- Fermer le jeu arrête l'installation en cours (elle continuait sans fenêtre) : elle reprend au lancement suivant.
 
 ## 0.5.3
 
