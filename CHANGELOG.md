@@ -13,6 +13,7 @@
 
 **Corrections**
 - Le familier suit de nouveau le personnage sur Astram (il restait à l'endroit d'arrivée).
+- Quand une étape « parler à quelqu'un » se valide, le dialogue reste ouvert (il se fermait aussitôt, avec un petit saut de l'écran).
 - La mise à jour en 0.5.2 pouvait échouer à l'étape « Données du jeu » (« la commande a échoué ») : il manquait un fichier de langue des cartes, maintenant téléchargé.
 
 ## 0.5.2
