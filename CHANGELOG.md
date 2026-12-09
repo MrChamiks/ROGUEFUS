@@ -1,5 +1,20 @@
 # Changelog
 
+## 0.5.3
+
+**Montée de niveau**
+- Un niveau gagné fait monter une **colonne de lumière dorée** autour du personnage, avec des étincelles, « Niveau N ! » au-dessus de sa tête et le son de montée de niveau du client 1.29. En combat à la victoire, et sur l'île (contrats, quêtes…).
+
+**S'y rendre**
+- Un bouton **➜ S'y rendre** dans les suivis de quête et dans le livre de quêtes : le héros marche seul jusqu'au lieu de l'étape (un personnage à qui parler, un élément à examiner, le groupe d'un combat de quête, la sous-zone d'une chasse…). Si l'étape demande de parler à quelqu'un, le dialogue s'ouvre à l'arrivée. À la chasse, il s'arrête à côté du groupe : le combat reste votre choix.
+
+**Auras**
+- Les auras des niveaux 100 et 200 ne s'affichent plus que quand le personnage est immobile (toujours désactivables dans Options → Affichage).
+
+**Corrections**
+- Le familier suit de nouveau le personnage sur Astram (il restait à l'endroit d'arrivée).
+- La mise à jour en 0.5.2 pouvait échouer à l'étape « Données du jeu » (« la commande a échoué ») : il manquait un fichier de langue des cartes, maintenant téléchargé.
+
 ## 0.5.2
 
 **Le niveau de l'île** (nouveau)
