@@ -1,5 +1,22 @@
 # Changelog
 
+## 0.5.5
+
+**Le Dofus Englouti : la fin de la campagne** (chapitres V à X, niveaux 60 à 135)
+- Six nouveaux chapitres : les lumières sous la mer, un aventurier égaré au cimetière, la mémoire d'un dragon, l'invasion d'Astram, Incarnam avant la Chute, et la descente dans le sanctuaire englouti jusqu'au Léviathan des Oubliés. Le Dofus Englouti se gagne à la fin.
+- Trois nouveaux personnages : Balthus le pêcheur (plage du sud), l'Égaré (cimetière) et Néris, la dernière gardienne.
+- **Combats à défendre** : des instruments, des gardiens ou des sceaux à protéger. S'il en tombe un, la défense échoue, mais personne ne meurt : on recommence quand on veut.
+- **Rémanences** : des combats contre les souvenirs de vos propres héros tombés, qui se battent avec leurs sorts. Il y en a autant que de héros dans l'équipe (trois au plus).
+- **Visions** : des cinématiques racontent ce que le Dofus a gardé en mémoire.
+- Chaque combat de la campagne a été joué par toutes les classes, en solo, pour vérifier qu'il se gagne : les boss restent durs, mais aucun n'est imbattable.
+
+**Équipe**
+- Jusqu'à **8 personnages** combattent ensemble en solo (4 avant).
+
+**Corrections**
+- L'affichage pouvait se casser (seule la mer restait visible) quand Astram libérait des images du sol encore montrées par un combat dans la zone.
+- Les Pandawas ivres n'apparaissent plus dans les groupes du niveau III de l'île : Dofus Retro n'a pas leur image.
+
 ## 0.5.4
 
 **Launcher**
