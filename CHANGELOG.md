@@ -13,6 +13,10 @@
 **Équipe**
 - Jusqu'à **8 personnages** combattent ensemble en solo (4 avant).
 
+**Donjons**
+- Les salles du donjon d'Incarnam sont redessinées autour du terrain : la grotte continue tout autour (paroi, dalles, stalagmites, herbes) et remplit l'écran, au lieu des bandes noires. Le terrain de combat ne change pas.
+- **Vue normale** dans les donjons : le bouton ▦ du combat (à côté de ▼) enlève le plateau semi-tactique. On joue alors sur une grille posée sur le sol, et le décor (poteaux, herbes, stalagmites…) passe devant ou derrière les personnages, comme dans Dofus. La vue semi-tactique reste celle par défaut.
+
 **Corrections**
 - L'affichage pouvait se casser (seule la mer restait visible) quand Astram libérait des images du sol encore montrées par un combat dans la zone.
 - Les Pandawas ivres n'apparaissent plus dans les groupes du niveau III de l'île : Dofus Retro n'a pas leur image.
