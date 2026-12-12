@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.5.6
+
+**Donjons**
+- Les salles de **20 donjons de plus** sont redessinées autour du terrain, comme celles d'Incarnam : chaque donjon continue tout autour et remplit l'écran, avec son propre décor. Les Champs, l'Ensablé, les Bouftous, les Tofus, les Squelettes, Nowel, les Blops, la Grotte Hesque, les Larves, les Forgerons, les Bulbes, les Scarafeuilles, les Bworks, les Gelées, le Château Wa, le Koulosse, le Bateau du Chouque, le Rat Blanc, le Rat Noir et les Wabbits. Le terrain de combat ne change pas.
+- Les salles se refont toutes seules au lancement du jeu, pendant qu'on joue (en HD si les images HD sont choisies). Elles se fabriquent aussi plus vite qu'avant.
+
 ## 0.5.5
 
 **Le Dofus Englouti : la fin de la campagne** (chapitres V à X, niveaux 60 à 135)
