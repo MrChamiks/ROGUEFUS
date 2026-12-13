@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.5.7
+
+**Astuces**
+- Un petit panneau d'astuces s'ouvre à l'arrivée sur l'île tant qu'on ne l'a pas vu : le mode héros (plusieurs personnages à la fois), la coop entre amis, les voyages, les options. On le revoit quand on veut dans Options › À propos.
+
+**Donjons**
+- Les salles de **14 donjons de plus** sont redessinées autour du terrain : les Canidés, le Dragon Cochon, le Labyrinthe du Dark Vlad, l'Arche d'Otomaï, la Bibliothèque du Maître Corbac, le Kitsoune, Moon, le Tofu Royal, le Minotoror, l'Antre de la Goule, le Laboratoire du Tynril, le Bworker, l'Antre de l'Infortuné et la Salle du Minotot. Le terrain de combat ne change pas.
+- Les salles se refont toutes seules au lancement du jeu, pendant qu'on joue.
+
+**Installation**
+- L'installation est plus rapide : environ 23 minutes au lieu de 30 sur la même machine.
+
 ## 0.5.6
 
 **Donjons**
