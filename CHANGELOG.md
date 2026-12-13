@@ -1,5 +1,42 @@
 # Changelog
 
+## 0.5.9
+
+**Maison**
+- **La maison au bord du lac** : la tour blanche près du lac d'Astram est à vendre, 10 000 kamas. Sven Möbelsson, le vendeur de meubles (devant sa maison, à côté du forgeron), vous la propose dans une quête. Un panneau « À vendre » est posé sur sa porte. Elle est livrée avec un lit, une table et une chaise. Si vous aviez déjà meublé votre maison, elle reste à vous.
+- **MOBIFUS**, le magasin de meubles en catalogue : 145 meubles rangés en 9 rayons (Chambre, Salon, Cuisine, Jardin…), chacun avec son nom à la suédoise et son prix. On l'ouvre depuis la fenêtre Maison.
+- **Trophées** : la première fois que vous battez un monstre, vous recevez sa statue, à poser chez vous. Les amis qui visitent votre maison la voient aussi.
+
+**Monstres**
+- Les groupes reprennent les **vraies compositions de Dofus** : chaque groupe est tiré de la liste des monstres de sa zone, comme dans le jeu d'origine, et mélange les espèces (Bouftons blancs et noirs avec des Bouftous, Pissenlits, Roses et Tournesols avec des Tofus, Crabes et Pious au lac…). C'est vrai à Incarnam comme à tous les niveaux de l'île.
+- Les groupes comptent de 1 à 5 monstres partout.
+- Les monstres qui partagent un même dessin ont maintenant **leurs vraies couleurs** : Pious vert, jaune, rouge, rose et violet, Champas, Koalaks, Dragoss, Dragodindes sauvages…
+- L'énergie de l'île compte les monstres vaincus : **20 par niveau** pour faire venir le gardien.
+
+**Faux aventuriers**
+- Ils vivent leur vie : ils s'assoient au zaap, se reposent, font des emotes (flûte, santé, bravo…) et vous saluent quand vous passez près d'eux. Ils gagnent parfois un niveau en revenant d'un combat.
+- **Habitués** : certains reviennent d'une partie à l'autre, avec quelques niveaux de plus, et disent « Re ! » en vous revoyant.
+- De temps en temps, un habitué se souvient d'un de vos héros tombés.
+
+**Options**
+- **Nouvelles musiques** (dans Son, décochée par défaut) : les combats jouent au hasard deux nouvelles musiques de RogueFus, Ambush et Skirmish, au lieu de celles de Dofus. Les boss et les donjons gardent la leur.
+- **Ordre de jeu** (dans Combat) : la file des tours se place à droite, en haut ou en bas de l'écran.
+- **Habitués de l'île** (dans Affichage) : un bouton pour oublier les habitués et voir arriver de nouvelles têtes.
+
+**Héros tombés**
+- Sur l'écran d'accueil, une croix au survol d'une tombe la retire, après confirmation.
+
+**Fluidité**
+- Moins de petits ralentissements : les images se chargent sans bloquer le jeu, les apparences se préparent plus vite, et les combats sur l'île dessinent bien moins de choses à chaque image.
+- Plus d'écran noir au lancement d'un combat, ni de mer seule au retour sur l'île : l'image reste affichée le temps que la suivante soit prête.
+
+**Corrections**
+- Le panneau « Niveau supérieur » ne se rouvre plus au retour sur l'île.
+- Le forgeron d'Astram a son propre personnage.
+
+**Coop**
+- Une partie à plusieurs demande la version 0.5.9 chez tous les joueurs.
+
 ## 0.5.8
 
 **Combat**
