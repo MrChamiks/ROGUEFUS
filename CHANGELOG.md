@@ -1,5 +1,18 @@
 # Changelog
 
+## 0.5.10
+
+**Fluidité**
+- Fini les petits gels de temps en temps : les faux aventuriers ne préparent plus d'un coup toutes leurs emotes, seulement celle qu'ils jouent, et les personnages comme la minicarte se préparent par petits morceaux, sans bloquer le jeu. C'était surtout visible en qualité HD.
+- Le jeu fait beaucoup moins travailler l'ordinateur : il est limité à 60 images par seconde par défaut (il en dessinait autant que l'écran pouvait en afficher, jusqu'à 120 ou 144), et ralentit quand sa fenêtre est cachée ou réduite. Les ventilateurs devraient rester calmes.
+
+**Options**
+- **Images par seconde** (dans Affichage) : une barre pour choisir de 30 à 240 images par seconde, 60 par défaut. L'écran ne peut pas en afficher plus que sa propre fréquence.
+- **Ralentir en arrière-plan** (dans Affichage, activé par défaut) : quand la fenêtre du jeu est cachée ou réduite, il ne dessine plus que 8 images par seconde. Le jeu continue de tourner et la coop reste connectée.
+
+**Coop**
+- La 0.5.10 peut jouer avec la 0.5.9.
+
 ## 0.5.9
 
 **Maison**
