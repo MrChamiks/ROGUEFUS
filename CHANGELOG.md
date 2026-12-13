@@ -1,5 +1,24 @@
 # Changelog
 
+## 0.5.8
+
+**Combat**
+- **On joue ses invocations** : les créatures des Osamodas, Sadida et autres invocateurs jouent leur tour comme vos héros (sauf celles qui n'ont aucun sort, comme la Cawotte).
+- **Nouvelle file de jeu** : une colonne de petites cartes à droite, bleues pour les alliés, rouges pour les ennemis, chacune avec sa barre de vie. Les invocations ont une carte plus petite et le nom de leur invocateur.
+- **Fiche des combattants** : au survol d'un monstre, sur le terrain ou dans la file, sa fiche s'ouvre en bas à gauche : vie, PA, PM, résistances (son point faible mis en avant) et effets en cours.
+- Les coups portés à un ennemi invisible affichent leurs dégâts.
+
+**Niveaux et notifications**
+- **Niveau supérieur** : chaque niveau gagné ouvre un panneau qui montre ce qu'il rapporte : vie, points de sort, points de caractéristique et nouveaux sorts.
+- Les notifications sont refaites : un bandeau doré pour les grands moments (succès, quête, donjon terminé…), les gains en bas à droite avec l'icône de l'objet, et une bulle sobre au centre pour les informations et les refus.
+
+**Corrections**
+- Le Lancer de tofu du Minotoror fait de nouveau des dégâts.
+- La Cawotte ne rejoue plus son apparition en boucle pendant tout le combat, et ne peut plus être invoquée sur une case occupée.
+
+**Coop**
+- Une partie à plusieurs demande la version 0.5.8 chez tous les joueurs.
+
 ## 0.5.7
 
 **Astuces**
