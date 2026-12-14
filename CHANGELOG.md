@@ -1,5 +1,24 @@
 # Changelog
 
+## 0.5.11
+
+**Banque**
+- **Fini les objets en double ou perdus** : cliquer très vite sur un objet du coffre pouvait le dupliquer, puis en faire disparaître un au dépôt suivant. Chaque objet ne passe plus qu'une fois. Les sauvegardes touchées sont réparées au lancement : un objet présent en double n'est gardé qu'une fois.
+- Le coffre ne remonte plus tout en haut à chaque objet déplacé : il reste là où vous étiez.
+- **Onglet Runes** : les runes de forgemagie se rangent dans le coffre du compte, pour les passer d'un personnage à l'autre. Un clic fait passer toutes les runes d'une sorte.
+
+**Grimoire**
+- **Voir un sort à chaque niveau** : des boutons de 1 à 6 en haut de la fiche montrent le sort au niveau choisi, sans le monter. L'encadré « Au niveau suivant » reste affiché.
+- **Baisser un sort d'un niveau** : un lien sous le bouton de montée rend les points de ce niveau, sans tout réinitialiser.
+- **Copier depuis** : copie les barres de sorts d'un autre de vos personnages de la même classe.
+- La fenêtre est un peu plus grande.
+
+**Options**
+- **Icônes de sorts en couleur** (dans Affichage, décochée par défaut) : le fond des icônes prend la couleur de l'élément du sort, comme dans Dofus 3 (terre, feu, eau, air), et violet pour les sorts à plusieurs éléments.
+
+**Coop**
+- La 0.5.11 peut jouer avec la 0.5.10 et la 0.5.9.
+
 ## 0.5.10
 
 **Fluidité**
