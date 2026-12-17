@@ -1,5 +1,32 @@
 # Changelog
 
+## 0.5.12
+
+**Combats**
+- **Fini le combat bloqué avec la Sacrifiée du Sadida** : quand la poupée lançait Sacrifice, elle mourait pendant son propre tour et plus rien ne pouvait le finir, il fallait quitter le combat. Son tour se termine maintenant tout seul. C'est vrai aussi pour un héros qui meurt sur un piège pendant son déplacement.
+- **Le Coffre Animé de l'Enutrof sert enfin** : s'il est encore en vie à la fin du combat, sa prospection s'ajoute à celle de l'Enutrof, comme dans Dofus, et son sort Prospection l'augmente encore.
+
+**Donjons**
+- **Les donjons des rats reprennent les niveaux de la 1.29** : dans les donjons du Rat Noir et du Rat Blanc, chaque salle a ses monstres à un niveau fixe, comme à l'époque (Rats de Marais et Rats Croc niveau 70, Rats Batteurs et Rats Bajoie niveau 80, Rat Noir et Rat Blanc niveau 100). Avant, chaque rat tirait son niveau au hasard jusqu'à 110 ou 140, avec deux fois plus de points de vie. Les rats plus forts sont dans le repaire de Sphincter Cell, qui reprend lui aussi ses salles de la 1.29. Le jeu refait ses données au prochain lancement.
+
+**Île des Aventuriers**
+- **Le gardien se voit de loin** : une flamme orange, la couleur du phénix, brûle au-dessus de son groupe, et un point orange le montre sur la minicarte et sur la carte de la zone. Il attend à quelques pas de la statue du phénix.
+
+**Panoplies**
+- **Plus de fragments** : un combat en donne à peu près deux fois plus, et la salle du boss d'un donjon en donne 10 de plus au lieu de 5. Les pièces coûtent un peu moins cher.
+- Un héros bien plus fort que le contenu garde au moins un quart des fragments, au lieu de n'en recevoir aucun.
+- **Les panoplies en or et en diamant sont retirées** : leurs pièces ne donnaient aucun bonus (elles n'ont jamais pu s'obtenir dans le vrai jeu). Le forgeron ne les propose plus, et celles que vous aviez disparaissent.
+- Les lignes de Prospection des objets s'affichent enfin dans leur description.
+
+**Raccourcis**
+- **Choisir les touches des sorts** : l'onglet Raccourcis des options a dix nouvelles lignes, une par case de la barre. Ctrl (ou Alt) et Maj avec la même touche donnent toujours la barre du milieu et celle du haut.
+
+**Menu**
+- Le bouton pour supprimer un personnage est maintenant toujours visible dans la liste, en discret (il n'apparaissait qu'au passage de la souris).
+
+**Coop**
+- La 0.5.12 peut jouer avec la 0.5.11, la 0.5.10 et la 0.5.9.
+
 ## 0.5.11
 
 **Banque**
