@@ -1,5 +1,16 @@
 # Changelog
 
+## 0.5.13
+
+**Combats**
+- **Un échec critique ne bloque plus le sort** : il coûte toujours ses PA, mais ne compte plus comme un lancer, comme dans la 1.29. Le sort n'entre pas en relance et peut être relancé dans le même tour (un sort de soutien qui rate peut être retenté tout de suite).
+- **Le taux de coups critiques réel s'affiche** : à côté du taux du sort ou de l'arme (« 1/50 »), la description donne le vôtre, qui dépend de votre agilité et de vos bonus de coups critiques (« toi 1/31 »). En combat, les bonus du moment comptent aussi. Avec peu d'agilité, il est un peu moins bon que celui du sort, comme dans la 1.29.
+- **Le Minotoror lance ses tofus sur les joueurs** : son Lancer de tofu vise la case devant un héros pour le frapper et le repousser, au lieu de jeter des tofus dans le vide.
+- **Les héros mis KO gardent leur part** : en Relax, un héros de l'équipe tombé pendant un combat que l'équipe gagne reçoit quand même son expérience, ses kamas, son butin et ses fragments. En Hardcore, un héros qui tombe ne reçoit rien.
+
+**Coop**
+- Les règles des combats changent : la 0.5.13 ne peut jouer qu'avec la 0.5.13. Mettez tous le jeu à jour.
+
 ## 0.5.12
 
 **Combats**
